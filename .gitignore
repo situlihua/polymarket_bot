@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.py[cod]
+
+data/*.log
+data/sim_state_persistent.json
+data/tick_log_*.csv
+data/chainlink_price_api.json
+data/polymarket_live_config.json
+data/live_orders.jsonl
+rm.txt
+
+.agents/
+
