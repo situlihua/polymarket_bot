@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "polymarket_bot"
+version = "0.1.0"
+description = "A trading bot for Polymarket prediction markets"
+requires-python = ">=3.10"
+dependencies = [
+    "py-clob-client>=0.16.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "eth-account>=0.10.0",
+    "web3>=6.0.0",
+    "pydantic>=2.0.0",
+    "loguru>=0.7.0",
+    "schedule>=1.2.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+polymarket-bot = "polymarket_bot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
